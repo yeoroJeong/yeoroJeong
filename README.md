@@ -46,6 +46,25 @@
 
 <br />
 
+[![AI Study Hub](./assets/ai-study-hub.svg?v=01)](https://ai-study-hub-284828.web.app/)
+**SSAFY AI 교안과 실습·과제 풀이를 한곳에서 관리하는 개인 학습 플랫폼**
+
+Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부터 코드 작성·자동 채점·오답 복습까지 하나의 흐름으로 연결했습니다.
+
+| 핵심 영역 | 구현 내용 |
+| :--- | :--- |
+| 학습 콘텐츠 | Easy 교안 10개를 설명·그림·코드·실행 결과와 함께 차시별로 제공 |
+| 문제 풀이 | 실습·과제 10세트의 코드 편집, 공식 답안 기반 자동 채점, 선행 문맥·자동완성 지원 |
+| 복습·평가 | 오답·헷갈림 노트, 개인 메모, 월평 모의고사 4세트와 독립적인 진도 관리 |
+| 데이터 동기화 | Google 로그인과 Cloud Firestore를 이용한 사용자별 풀이·학습·복습 상태 저장 |
+| 빌드·배포 | Notebook 변환·무결성 검사·HTTP 스모크 테스트 후 GitHub Actions에서 Firebase Hosting 자동 배포 |
+
+`Python` `JavaScript` `Jupyter Notebook` `Firebase Auth` `Cloud Firestore` `GitHub Actions`
+
+[**Live Site ↗**](https://ai-study-hub-284828.web.app/) · `Private Repository`
+
+<br />
+
 [![Carbon Neutral Mobile Game](./assets/carbon-game.svg)](https://github.com/MobileGameInha/Capstone-Mobile-Game)
 **탄소중립을 타일 게임의 규칙과 시각 효과로 풀어낸 교육형 캐주얼 게임**
 
@@ -124,8 +143,9 @@
 | 영역 | 활용 경험 |
 | :--- | :--- |
 | AI & Backend (LocalHub 팀 스택) | OpenAI API 연동, FastAPI·SQLAlchemy·SQLite, WebSocket |
-| Data & Automation | Python 기반 데이터 수집·검증, 정기 실행 워크플로 |
+| Data & Automation | Python 기반 데이터 수집·검증, Jupyter Notebook 콘텐츠 변환, 정기 실행 워크플로 |
 | Web | TypeScript·React 기반 서비스 화면, LocalHub의 Vue 3, HTML·CSS·JavaScript 학습 도구 |
+| Cloud | Firebase Authentication·Cloud Firestore 사용자 데이터 동기화, Firebase Hosting 배포 |
 | Mobile & Game | Kotlin·Android UI 및 REST API 연동, Unity·C# 게임 로직 |
 | Collaboration | Git 브랜치, Pull Request, 코드 리뷰, 가이드 문서 |
 
