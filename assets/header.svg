@@ -8,7 +8,7 @@
 <rect width="1200" height="440" rx="24" fill="url(#bg)"/><rect width="1200" height="440" rx="24" fill="url(#grid)"/>
 <circle cx="985" cy="208" r="270" fill="url(#halo)"/><path d="M24 2H1176" stroke="url(#accent)" stroke-width="4"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<rect x="52" y="42" width="211" height="32" rx="16" fill="#122f3e" stroke="#63f3db" stroke-opacity=".5"/><circle cx="70" cy="58" r="4" fill="#63f3db"/><text x="84" y="63" fill="#93ffe9" font-size="12" font-weight="700" letter-spacing="2">AI / SW DEVELOPER</text>
+<rect x="52" y="42" width="306" height="32" rx="16" fill="#122f3e" stroke="#63f3db" stroke-opacity=".5"/><circle cx="70" cy="58" r="4" fill="#63f3db"/><text x="84" y="63" fill="#93ffe9" font-size="12" font-weight="700" letter-spacing="2">DATA ENGINEERING · AI / SW</text>
 <text x="48" y="157" fill="#f4f7ff" font-size="75" font-weight="800" letter-spacing="-3">HYUNSOO</text>
 <text x="48" y="238" fill="url(#accent)" font-size="84" font-weight="800" letter-spacing="-3">JEONG.</text>
 <text x="53" y="282" fill="#c0cce7" font-size="22">From data to working software.</text>
