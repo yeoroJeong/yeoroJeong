@@ -27,24 +27,6 @@
 
 ## Selected Projects
 
-### 웹툰파인더
-
-웹툰을 검색하고 출처가 있는 답변을 제공하는 SSAFY 개인 프로젝트입니다. 작품 판본과 작가를 대조해 여러 출처의 데이터를 연결하고, RAG 답변에 근거를 표시했습니다. LangGraph로 도구 호출과 재계획 흐름을 구성하고, 작품과 독서 일정을 저장해 Google 캘린더에 등록할 수 있게 했습니다.
-
-동일한 작품·질문·모델에서 색인 유무에 따른 근거 반환을 비교했습니다. Windows 한글 경로에서 Chroma 색인을 다시 열 때 발생한 오류를 재현하고 수정한 뒤 플래너 테스트 14개를 통과했습니다.
-
-`Python` `FastAPI` `LangGraph` `Chroma` `Next.js`
-
-### SSAFY 뉴스 데이터 파이프라인
-
-팀 과제에서 RSS 수집·정제·PostgreSQL 적재를 구현했습니다. URL 고유 제약과 변경 감지 UPSERT로 중복을 막았고, 저장 중 오류가 발생하면 배치 전체를 롤백하도록 구성했습니다. 실제 RSS를 세 번 수집했을 때 신규 적재 후 50행이 유지됐고, PostgreSQL 통합 테스트를 포함한 테스트 12개가 통과했습니다.
-
-후속 팀 배치 과제에서는 정상 입력 83건과 빈 입력 0건을 검증하고, 실행 이력과 재실행 체크섬을 확인해 제출 리포트를 작성했습니다.
-
-`Python` `PostgreSQL` `Docker Compose` `pytest`
-
-<br />
-
 [![LocalHub](./assets/localhub.svg)](https://github.com/Moon-ye-rin/LocalHub)
 **서울·경기 지역정보를 검색하고 대화·지도·커뮤니티로 연결하는 협업 프로젝트**
 
@@ -79,7 +61,7 @@ Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부�
 
 `Python` `JavaScript` `Jupyter Notebook` `Firebase Auth` `Cloud Firestore` `GitHub Actions`
 
-[**Live Site ↗**](https://ai-study-hub-284828.web.app/) · `Private Repository`
+[**Live Site ↗**](https://ai-study-hub-284828.web.app/) · [GitHub 저장소](https://github.com/yeoroJeong/ai-study-hub) · 비공개
 
 <br />
 
@@ -154,12 +136,75 @@ Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부�
 
 <br />
 
-### 그 밖의 SSAFY 프로젝트
+[![ToonFinder](./assets/toonfinder.svg)](https://github.com/yeoroJeong/toonfinder)
+**출처를 인용하는 웹툰 검색과 독서 계획을 구현한 SSAFY 개인 프로젝트**
 
-- **Race Winter** — 3인 팀에서 Python 주행 후보를 개선하고, 트랙별 주행 로그와 소스 버전을 정리했습니다. 트랙 61의 파일 크기 제한을 충족한 후보는 로컬 5회 완주에서 중앙값 159.062초를 기록했습니다.
-- **SSAFY DAY Manager** — 단답형 퀴즈 100문항을 추가하고, 문제 선택·풀이 화면을 분리해 진행자 답안 창과 동기화했습니다.
-- **Lucky Notes** — 수신자별로 받은 편지 수에 맞춰 롤링페이퍼의 PDF 인쇄 레이아웃을 조정했습니다.
-- **SQLPass** — SQLD 학습 대시보드에 개념별 복습 자료, 즉시 채점, 제한시간 시험, 오답 재풀이를 구현했습니다. [SQLPass 저장소](https://github.com/yeoroJeong/sqlpass)
+- 작품 판본과 작가를 대조해 여러 출처의 데이터를 연결하고, RAG 답변에 근거를 표시했습니다.
+- LangGraph로 도구 호출과 재계획을 구성하고, 작품과 독서 일정을 저장해 Google 캘린더에 등록할 수 있게 했습니다.
+- 같은 작품·질문·모델로 색인 유무에 따른 근거 반환을 비교했습니다. Windows 한글 경로의 Chroma 색인 오류를 수정한 뒤 플래너 테스트 14개를 통과했습니다.
+
+`Python` `FastAPI` `LangGraph` `Chroma` `Next.js`
+
+[**GitHub 저장소 ↗**](https://github.com/yeoroJeong/toonfinder) · [최종 제출 커밋](https://github.com/yeoroJeong/toonfinder/commit/16f2778b11ecf832bc7432b92279d5393d4331a2) · 비공개
+
+<br />
+
+[![SSAFY 뉴스 데이터 파이프라인](./assets/ssafy-data-pipeline.svg)](https://lab.ssafy.com/packageair/de-pjt/-/tree/JeongHyeonSoo/f601-f605)
+**RSS 수집부터 PostgreSQL 적재·재실행 검증까지 진행한 SSAFY 팀 과제**
+
+- RSS 수집·정제·저장을 구현했습니다. URL 고유 제약과 변경 감지 UPSERT로 중복을 막고, SQL 오류 시 배치 전체를 롤백하도록 구성했습니다.
+- 실제 RSS를 세 번 수집해 50행이 유지되는지 확인했고, PostgreSQL 통합 테스트를 포함해 12개가 통과했습니다.
+- 후속 팀 배치 과제에서 정상 입력 83건과 빈 입력 0건을 검증하고, 실행 이력과 재실행 체크섬을 확인해 제출 리포트를 작성했습니다.
+
+`Python` `PostgreSQL` `Docker Compose` `pytest`
+
+[**SSAFY Git 팀 저장소 ↗**](https://lab.ssafy.com/s16/data/de-pjt) · [개인 구현 브랜치](https://lab.ssafy.com/packageair/de-pjt/-/tree/JeongHyeonSoo/f601-f605) · [뉴스 적재 MR !7](https://lab.ssafy.com/s16/data/de-pjt/-/merge_requests/7) · [배치 검증 MR !5](https://lab.ssafy.com/packageair/de-pjt/-/merge_requests/5) · SSAFY 계정 권한 필요
+
+<br />
+
+[![SSAFY Race Winter](./assets/race-winter.svg)](https://github.com/yeoroJeong/ssafy-race-winter)
+**주행 로그와 반복 실험으로 Python 주행 후보를 검증한 3인 팀 프로젝트**
+
+- 주행 후보를 개선하고 트랙별 로그, 실행에 사용한 소스 버전, 실패한 실험을 정리했습니다.
+- 트랙 61에서 200KB 이하 후보로 로컬 5회 완주해 중앙값 159.062초를 기록했습니다.
+
+`Python` `AirSim` `CSV` `JSON`
+
+[**GitHub 저장소 ↗**](https://github.com/yeoroJeong/ssafy-race-winter) · [트랙 기록과 실험 인수인계 PR #11](https://github.com/yeoroJeong/ssafy-race-winter/pull/11) · 비공개
+
+<br />
+
+[![SSAFY DAY Manager](./assets/ssafy-day.svg)](https://github.com/yeoroJeong/ssafyday18-manager-quiz)
+**팀 편성, 점수, 퀴즈 진행을 한곳에서 관리하는 반 행사 도구**
+
+- 단답형 상식 퀴즈 100문항을 추가하고, 선택 화면과 풀이 화면을 분리했습니다.
+- 진행자 답안 창을 동기화하고, 파일로 연 HTML에서도 누락된 갱신을 다시 시도하도록 개선했습니다.
+
+`JavaScript` `Firebase Hosting` `GitHub Actions`
+
+[**GitHub 저장소 ↗**](https://github.com/yeoroJeong/ssafyday18-manager-quiz) · [퀴즈·진행자 화면 PR #1](https://github.com/yeoroJeong/ssafyday18-manager-quiz/pull/1) · 비공개
+
+<br />
+
+[![Lucky Notes](./assets/lucky-notes.svg)](https://github.com/yeoroJeong/class18-lucky-notes)
+**칭찬 편지를 수신자별 롤링페이퍼로 출력하는 반 행사 도구**
+
+- 인쇄용 앨범 레이아웃을 디자인하고, 수신자별로 받은 편지 수에 맞춰 PDF 페이지 구성을 조정했습니다.
+
+`JavaScript` `Node.js` `Print CSS`
+
+[**GitHub 저장소 ↗**](https://github.com/yeoroJeong/class18-lucky-notes) · [인쇄 레이아웃 커밋](https://github.com/yeoroJeong/class18-lucky-notes/commit/1cf828b9e3c72657393d78738be0f4410d4a32ae) · 비공개
+
+<br />
+
+[![SQLPass](./assets/sqlpass.svg)](https://github.com/yeoroJeong/sqlpass)
+**핵심 개념과 연습 문항을 연결한 SQLD 학습 사이트**
+
+- 대시보드, 개념별 치트시트, 즉시 채점·제한시간 시험·오답 재풀이 모드를 구현했습니다.
+
+`HTML` `CSS` `JavaScript` `SQL`
+
+[**GitHub 저장소 ↗**](https://github.com/yeoroJeong/sqlpass)
 
 <br />
 
