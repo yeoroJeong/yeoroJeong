@@ -27,7 +27,7 @@
 
 ## Selected Projects
 
-[![ToonFinder](./assets/toonfinder.svg?v=2026120601)](https://github.com/yeoroJeong/toonfinder)
+[![ToonFinder](./assets/ranked/01-toonfinder.svg)](https://github.com/yeoroJeong/toonfinder)
 **출처를 인용하는 웹툰 검색과 독서 계획을 구현한 SSAFY 개인 프로젝트**
 
 - 작품 판본과 작가를 대조해 여러 출처의 데이터를 연결하고, RAG 답변에 근거를 표시했습니다.
@@ -40,7 +40,7 @@
 
 <br />
 
-[![SSAFY 뉴스 데이터 파이프라인](./assets/ssafy-data-pipeline.svg?v=2026120602)](https://lab.ssafy.com/packageair/de-pjt/-/tree/JeongHyeonSoo/f601-f605)
+[![SSAFY 뉴스 데이터 파이프라인](./assets/ranked/02-ssafy-data-pipeline.svg)](https://lab.ssafy.com/packageair/de-pjt/-/tree/JeongHyeonSoo/f601-f605)
 **RSS 수집부터 PostgreSQL 적재·재실행 검증까지 진행한 SSAFY 팀 과제**
 
 - RSS 수집·정제·저장을 구현했습니다. URL 고유 제약과 변경 감지 UPSERT로 중복을 막고, SQL 오류 시 배치 전체를 롤백하도록 구성했습니다.
@@ -53,7 +53,7 @@
 
 <br />
 
-[![Data Next](./assets/data-next.svg?v=2026120603)](https://github.com/yeoroJeong/Data_next)
+[![Data Next](./assets/ranked/03-data-next.svg)](https://github.com/yeoroJeong/Data_next)
 **데이터·AI·SW 신입 채용 공고를 모으는 채용 보드**
 
 공식 채용 정보를 수집하고, 신입 지원 가능 여부와 마감 상태를 검증해 게시하는 서비스입니다.
@@ -71,7 +71,7 @@
 
 <br />
 
-[![LocalHub](./assets/localhub.svg?v=2026120604)](https://github.com/Moon-ye-rin/LocalHub)
+[![LocalHub](./assets/ranked/04-localhub.svg)](https://github.com/Moon-ye-rin/LocalHub)
 **서울·경기 지역정보를 검색하고 대화·지도·커뮤니티로 연결하는 협업 프로젝트**
 
 **담당 역할** — 팀 아이디어를 취합해 요구사항을 정리하고, AI 개발 도구에 전달할 구현용 프롬프트를 작성했습니다. 팀원들과 AI를 활용해 공동 개발했습니다. 아래는 팀이 함께 구현한 기능입니다.
@@ -90,7 +90,7 @@
 
 <br />
 
-[![AI Study Hub](./assets/ai-study-hub.svg?v=2026120605)](https://ai-study-hub-284828.web.app/)
+[![AI Study Hub](./assets/ranked/05-ai-study-hub.svg)](https://ai-study-hub-284828.web.app/)
 **SSAFY AI 교안과 실습·과제 풀이를 한곳에서 관리하는 개인 학습 플랫폼**
 
 Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부터 코드 작성·자동 채점·오답 복습까지 하나의 흐름으로 연결했습니다.
@@ -109,7 +109,7 @@ Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부�
 
 <br />
 
-[![Carbon Neutral Mobile Game](./assets/carbon-game.svg?v=2026120606)](https://github.com/MobileGameInha/Capstone-Mobile-Game)
+[![Carbon Neutral Mobile Game](./assets/ranked/06-carbon-game.svg)](https://github.com/MobileGameInha/Capstone-Mobile-Game)
 **탄소중립을 타일 게임의 규칙과 시각 효과로 풀어낸 교육형 캐주얼 게임**
 
 - **게임 시스템** — 타일 입력·점수·탄소 게이지, 피버 모드, 조력자·방해자, 스테이지·챌린지
@@ -123,7 +123,7 @@ Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부�
 
 <br />
 
-[![Car-Give Android](./assets/car-give.svg?v=2026120607)](https://github.com/Car-Give/Android)
+[![Car-Give Android](./assets/ranked/07-car-give.svg)](https://github.com/Car-Give/Android)
 **Kotlin 기반 Android 팀 프로젝트**
 
 로그인·메인 화면의 Activity 구조와 Android UI 구성을 확인할 수 있는 저장소입니다. 프로젝트 의존성에 Retrofit·OkHttp·Gson·ViewModel이 구성되어 있습니다.
@@ -134,7 +134,7 @@ Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부�
 
 <br />
 
-[![Algorithm Study](./assets/algorithm-study.svg?v=2026120608)](https://github.com/yeoroJeong/algorithm-study-code-review)
+[![Algorithm Study](./assets/ranked/08-algorithm-study.svg)](https://github.com/yeoroJeong/algorithm-study-code-review)
 **풀이 제출부터 리뷰까지 이어지는 알고리즘 스터디**
 
 주차별 문제 풀이와 코드 리뷰를 함께 기록하는 팀 저장소입니다. 개인 풀이와 함께, 반복되는 스터디 운영을 자동화한 구조를 확인할 수 있습니다.
@@ -149,7 +149,7 @@ Jupyter Notebook 자료를 웹 학습 콘텐츠로 변환해, 개념 학습부�
 
 <br />
 
-[![Algorithm Pro Tips](./assets/pro-tips.svg?v=2026120609)](https://github.com/yeoroJeong/Algorithm_Pro_Tips)
+[![Algorithm Pro Tips](./assets/ranked/09-pro-tips.svg)](https://github.com/yeoroJeong/Algorithm_Pro_Tips)
 **문제 조건에서 알고리즘 선택까지 연결하는 학습 가이드**
 
 - 그래프 탐색·최단 경로·Union-Find·구간 질의 등 유형별 판단 기준 정리
